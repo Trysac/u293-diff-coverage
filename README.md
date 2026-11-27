@@ -2,8 +2,6 @@
 
 Measure test coverage of exactly the lines a change adds or modifies by joining a unified diff with a Cobertura XML or coverage.py JSON report.
 
-[![Python versions](https://img.shields.io/pypi/pyversions/trysac-diff-coverage)](https://pypi.org/project/trysac-diff-coverage/)
-
 ## Features
 
 - Standard library only; no runtime dependencies.
