@@ -2,7 +2,6 @@
 
 Measure test coverage of exactly the lines a change adds or modifies by joining a unified diff with a Cobertura XML or coverage.py JSON report.
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-diff-coverage)](https://pypi.org/project/trysac-diff-coverage/)
 [![Python versions](https://img.shields.io/pypi/pyversions/trysac-diff-coverage)](https://pypi.org/project/trysac-diff-coverage/)
 
 ## Features
@@ -16,8 +15,10 @@ Measure test coverage of exactly the lines a change adds or modifies by joining 
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-diff-coverage
+pip install "git+https://github.com/Trysac/u293-diff-coverage"
 ```
 
 The import name is `diff_coverage`.
