@@ -61,6 +61,12 @@ python -m diff_coverage --diff change.patch --coverage coverage.xml --fail-under
 
 The coverage format is detected from the first non-whitespace character: `<` for Cobertura XML, `{` for coverage.py JSON. Other content returns exit code `2`. Exit codes: `0` passed or no threshold, `1` below threshold, `2` usage, I/O, or parse error.
 
+## Agent skill
+
+`skill/diff-coverage/` packages the tool as an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. It bundles a single-file, standard-library copy of the same logic, so it runs without installing this package. Copy the folder into your agent's skills directory (for example `~/.claude/skills/`) and ask the agent for the diff coverage of a branch or pull request.
+
+The skill joins a unified diff with a Cobertura XML or coverage.py JSON report, applies the same path matching and rounding, and never runs git or reads the environment. See `skill/diff-coverage/references/how-it-works.md`.
+
 ## Why not diff-cover
 
 `diff-cover` is the best-known alternative. This utility uses only the Python standard library, refuses XML containing `<!DOCTYPE` or `<!ENTITY` before parsing, and defines explicit path matching rules with a pure API for other tools. It does not run git, read LCOV or JaCoCo, compute branch coverage, or post comments.
